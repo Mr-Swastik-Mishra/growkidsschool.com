@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow Kids School | Admissions Open 2025-26</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#1A4B8C',
+                        /* Deep Blue from Brochure */
+                        brandOrange: '#F28C28',
+                        /* Energetic Orange from CTA */
+                        brandYellow: '#FFD150',
+                        /* Logo Accent Yellow */
+                        softCream: '#FAFAFA' /* Gentle background color */
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body bg-softCream text-gray-800 antialiased overflow-x-hidden"></body><nav class="w-full bg-white shadow-lg fixed top-0 " style="z-index: 99999;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-24">
+
+            <div class="flex-shrink-0 flex items-center">
+                <a href="index.php.html" class="flex items-center gap-3 group">
+                    <div class="relative">
+                        <img src="images/logo.png" alt="Grow Kids School Logo" class="h-14 w-auto transform group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-black text-2xl leading-none text-brandBlue tracking-tight">
+                            GROW<span class="text-brandOrange">KIDS</span>
+                        </span>
+                        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 leading-none mt-1">
+                            International Standards • Surat
+                        </span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="hidden md:flex space-x-1 items-center">
+                <a href="index.php.html" class="px-4 py-2 text-brandBlue font-heading font-bold hover:text-brandOrange transition relative after:absolute after:bottom-0 after:left-4 after:right-4 after:h-0.5 after:bg-brandOrange after:scale-x-0 hover:after:scale-x-100 after:transition-transform">Home</a>
+                <a href="about.php.html" class="px-4 py-2 text-gray-600 font-heading font-semibold hover:text-brandBlue transition">About Us</a>
+                <a href="curriculum.php.html" class="px-4 py-2 text-gray-600 font-heading font-semibold hover:text-brandBlue transition">Curriculum</a>
+                <a href="facilities.php.html" class="px-4 py-2 text-gray-600 font-heading font-semibold hover:text-brandBlue transition">Campus</a>
+
+                <div class="ml-4">
+                    <a href="admissions.php.html" class="bg-brandOrange text-white px-8 py-3 rounded-full font-heading font-black shadow-md hover:bg-orange-500 hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300 active:scale-95">
+                        Apply 2025-26
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="p-2 rounded-xl bg-softCream text-brandBlue hover:bg-brandBlue hover:text-white transition-colors focus:outline-none shadow-sm">
+                    <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t-4 border-brandYellow shadow-2xl overflow-hidden animate-fade-in-down">
+        <div class="px-4 pt-4 pb-8 space-y-2">
+            <a href="index.php.html" class="flex items-center gap-3 px-4 py-3 text-brandBlue font-heading font-extrabold bg-blue-50 rounded-2xl">
+                <i class="fa-solid fa-house text-brandOrange"></i> Home
+            </a>
+            <a href="about.php.html" class="flex items-center gap-3 px-4 py-3 text-gray-600 font-heading font-semibold hover:bg-gray-50 rounded-2xl transition">
+                <i class="fa-solid fa-circle-info"></i> About Us
+            </a>
+            <a href="curriculum.php.html" class="flex items-center gap-3 px-4 py-3 text-gray-600 font-heading font-semibold hover:bg-gray-50 rounded-2xl transition">
+                <i class="fa-solid fa-book-open"></i> Curriculum
+            </a>
+            <a href="facilities.php.html" class="flex items-center gap-3 px-4 py-3 text-gray-600 font-heading font-semibold hover:bg-gray-50 rounded-2xl transition">
+                <i class="fa-solid fa-school"></i> Campus Facilities
+            </a>
+            <div class="pt-4 px-2">
+                <a href="admissions.php.html" class="block w-full text-center bg-brandOrange text-white py-4 rounded-2xl font-heading font-black shadow-lg">
+                    Admissions 2025-26
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-brandBlue overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-800 rounded-full opacity-50 blur-3xl"></div>
+        <div class="absolute bottom-10 left-10 w-64 h-64 bg-brandOrange rounded-full opacity-20 blur-3xl"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <span data-aos="fade-down" class="inline-block py-1 px-3 rounded-full bg-brandYellow/20 border border-brandYellow text-brandYellow font-bold text-sm mb-4 tracking-wider uppercase">
+            World-Class Campus in Vesu, Surat
+        </span>
+        <h1 data-aos="fade-up" data-aos-delay="100" class="text-4xl lg:text-6xl font-heading font-black text-white mb-6 leading-tight">
+            Explore Our <span class="text-brandOrange">Premium Facilities</span>
+        </h1>
+        <h2 data-aos="fade-up" data-aos-delay="200" class="text-xl font-body text-gray-200 max-w-3xl mx-auto font-medium leading-relaxed">
+            Grow Kids School offers 19+ state-of-the-art amenities designed to support play-based learning, physical growth, and intellectual development in early childhood.
+        </h2>
+    </div>
+</section>
+
+<section class="py-20 bg-softCream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-4 mb-12" data-aos="fade-right">
+            <div class="w-12 h-12 bg-brandOrange rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+                <i class="fa-solid fa-medal"></i>
+            </div>
+            <h2 class="text-3xl font-heading font-black text-brandBlue">Sports & Physical Activity</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="assets/images/horse-track.jpg" alt="Children at the Horse Riding Track in Surat" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-brandBlue font-bold text-xs">Premium</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Horse Riding Track</h3>
+                    <p class="text-gray-600 font-body text-sm">Building balance, coordination, and confidence through professional equestrian activities.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 bg-gray-200 overflow-hidden">
+                    <img src="assets/images/trampoline-park.jpg" alt="Indoor Trampoline Park for Kids" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Trampoline Park</h3>
+                    <p class="text-gray-600 font-body text-sm">A high-energy, safe zone designed for active play and gross motor skill development.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 group" data-aos="fade-up" data-aos-delay="300">
+                <div class="h-48 bg-gray-200 overflow-hidden">
+                    <img src="assets/images/swimming-pool.jpg" alt="Safe Swimming Pool for Toddlers" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Swimming Pool</h3>
+                    <p class="text-gray-600 font-body text-sm">Monitored aquatic sessions to introduce water safety and physical wellness.</p>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 lg:col-span-3 bg-brandBlue text-white rounded-2xl p-8 shadow-lg bg-[url('assets/images/pattern-bg.png')] bg-cover bg-center" data-aos="fade-up">
+                <h3 class="font-heading font-bold text-2xl text-brandYellow mb-6">Expansive Outdoor Grounds</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Cricket Ground</div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Football Ground</div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Hockey Ground</div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-check text-brandOrange"></i> Basketball Ground</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-4 mb-12" data-aos="fade-right">
+            <div class="w-12 h-12 bg-brandBlue rounded-full flex items-center justify-center text-white text-2xl shadow-lg">
+                <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h2 class="text-3xl font-heading font-black text-brandBlue">STEM & Innovation Hub</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-softCream rounded-2xl p-8 border-t-4 border-brandOrange hover:-translate-y-2 transition duration-300 shadow-md" data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-robot text-4xl text-brandOrange mb-4"></i>
+                <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Robotics Lab</h3>
+                <p class="text-gray-600 font-body text-sm">Fostering early logical thinking and creativity with age-appropriate robotics and interactive tech.</p>
+            </div>
+
+            <div class="bg-softCream rounded-2xl p-8 border-t-4 border-brandBlue hover:-translate-y-2 transition duration-300 shadow-md" data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-flask text-4xl text-brandBlue mb-4"></i>
+                <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Science Lab</h3>
+                <p class="text-gray-600 font-body text-sm">Application-based education spaces where curiosity is nurtured through safe, guided experiments.</p>
+            </div>
+
+            <div class="bg-softCream rounded-2xl p-8 border-t-4 border-brandYellow hover:-translate-y-2 transition duration-300 shadow-md" data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-desktop text-4xl text-brandYellow mb-4"></i>
+                <h3 class="font-heading font-bold text-xl text-brandBlue mb-2">Computer Lab</h3>
+                <p class="text-gray-600 font-body text-sm">Introducing essential digital literacy to prepare young minds for a tech-driven future.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 bg-softCream border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-4 mb-12" data-aos="fade-right">
+            <div class="w-12 h-12 bg-brandYellow rounded-full flex items-center justify-center text-brandBlue text-2xl shadow-lg">
+                <i class="fa-solid fa-puzzle-piece"></i>
+            </div>
+            <h2 class="text-3xl font-heading font-black text-brandBlue">Play & Holistic Development</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm text-center" data-aos="zoom-in" data-aos-delay="100">
+                <div class="w-16 h-16 mx-auto bg-blue-50 rounded-full flex items-center justify-center mb-4 text-brandBlue text-2xl"><i class="fa-solid fa-mound"></i></div>
+                <h4 class="font-heading font-bold text-brandBlue">Sand Pool</h4>
+            </div>
+            
+            <div class="bg-white p-6 rounded-xl shadow-sm text-center" data-aos="zoom-in" data-aos-delay="200">
+                <div class="w-16 h-16 mx-auto bg-orange-50 rounded-full flex items-center justify-center mb-4 text-brandOrange text-2xl"><i class="fa-solid fa-tree"></i></div>
+                <h4 class="font-heading font-bold text-brandBlue">Jungle Gym</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm text-center" data-aos="zoom-in" data-aos-delay="300">
+                <div class="w-16 h-16 mx-auto bg-yellow-50 rounded-full flex items-center justify-center mb-4 text-brandYellow text-2xl"><i class="fa-solid fa-child-reaching"></i></div>
+                <h4 class="font-heading font-bold text-brandBlue">Day Care</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm text-center" data-aos="zoom-in" data-aos-delay="400">
+                <div class="w-16 h-16 mx-auto bg-blue-50 rounded-full flex items-center justify-center mb-4 text-brandBlue text-2xl"><i class="fa-solid fa-users-rays"></i></div>
+                <h4 class="font-heading font-bold text-brandBlue">Parents Education</h4>
+            </div>
+        </div>
+
+        <div class="mt-12 bg-white border-2 border-brandBlue/10 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6" data-aos="fade-up">
+            <div>
+                <h3 class="font-heading font-bold text-2xl text-brandBlue mb-2">Beyond the Classroom</h3>
+                <p class="text-gray-600 font-body">Our campus also features a <strong>Huge Auditorium</strong> for <strong>All Indian Festival Celebrations</strong>, alongside a library of <strong>Video Books</strong> and a dedicated <strong>Education App</strong> to keep parents completely connected to their child's daily progress.</p>
+            </div>
+            <a href="admissions.php.html" class="whitespace-nowrap bg-brandOrange text-white px-8 py-4 rounded-full font-heading font-bold shadow-lg hover:bg-orange-500 transition duration-300">
+                Visit Campus
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-brandBlue text-white pt-20 pb-10 mt-20 relative overflow-hidden border-t-8 border-brandYellow">
+    <div class="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-blue-800 opacity-40 blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-72 h-72 rounded-full bg-brandOrange opacity-10 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            
+            <div data-aos="fade-up">
+                <div class="flex items-center gap-3 mb-6">
+                    <img src="images/logo.png" alt="Grow Kids School" class="h-12 w-auto brightness-0 invert">
+                    <h3 class="text-2xl font-heading font-black tracking-tighter">GROW<span class="text-brandYellow">KIDS</span></h3>
+                </div>
+                <p class="text-gray-300 font-body text-sm leading-relaxed mb-6">
+                    India's biggest play school in Vesu. We bridge global **IB standards** with trusted **CBSE academics** to nurture the next generation of leaders. [28]
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="100">
+                <h4 class="text-lg font-heading font-bold mb-6 text-brandYellow uppercase tracking-widest">Explore</h4>
+                <ul class="space-y-3 font-body text-sm">
+                    <li><a href="about.php.html" class="text-gray-300 hover:text-white flex items-center gap-2 group transition"><i class="fa-solid fa-arrow-right text-[10px] text-brandOrange group-hover:translate-x-1 transition-transform"></i> Our Philosophy</a></li>
+                    <li><a href="curriculum.php.html" class="text-gray-300 hover:text-white flex items-center gap-2 group transition"><i class="fa-solid fa-arrow-right text-[10px] text-brandOrange group-hover:translate-x-1 transition-transform"></i> IB + CBSE Program</a></li>
+                    <li><a href="facilities.php.html" class="text-gray-300 hover:text-white flex items-center gap-2 group transition"><i class="fa-solid fa-arrow-right text-[10px] text-brandOrange group-hover:translate-x-1 transition-transform"></i> Campus Facilities</a></li>
+                    <li><a href="admissions.php.html" class="text-gray-300 hover:text-white flex items-center gap-2 group transition"><i class="fa-solid fa-arrow-right text-[10px] text-brandOrange group-hover:translate-x-1 transition-transform"></i> Admission 2025-26</a></li>
+                </ul>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200">
+                <h4 class="text-lg font-heading font-bold mb-6 text-brandYellow uppercase tracking-widest">Trust & Safety</h4>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-brandOrange text-xl"></i>
+                        <span class="text-xs text-gray-300 font-body">100% Safe & Secure Campus</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-camera-retro text-brandOrange text-xl"></i>
+                        <span class="text-xs text-gray-300 font-body">24/7 Live CCTV Access</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-hand-holding-heart text-brandOrange text-xl"></i>
+                        <span class="text-xs text-gray-300 font-body">Experienced & Caring Faculty</span>
+                    </div>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="300">
+                <h4 class="text-lg font-heading font-bold mb-6 text-brandYellow uppercase tracking-widest">Get In Touch</h4>
+                <ul class="space-y-4 font-body text-sm text-gray-300">
+                    <li class="flex items-start gap-4 group">
+                        <div class="bg-white/10 p-2 rounded-lg group-hover:bg-brandOrange transition-colors"><i class="fa-solid fa-location-dot"></i></div>
+                        <span>Vesu Locality,<br>Surat, Gujarat, India</span>
+                    </li>
+                    <li class="flex items-center gap-4 group">
+                        <div class="bg-white/10 p-2 rounded-lg group-hover:bg-brandOrange transition-colors"><i class="fa-solid fa-phone"></i></div>
+                        <a href="tel:+918849675064" class="hover:text-white transition">+91 88496 75064</a>
+                    </li>
+                    <li class="flex items-center gap-4 group">
+                        <div class="bg-white/10 p-2 rounded-lg group-hover:bg-brandOrange transition-colors"><i class="fa-solid fa-envelope"></i></div>
+                        <a href="mailto:growkidsschool@gmail.com" class="hover:text-white transition">growkidsschool@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center">
+            <div class="flex flex-col md:items-start">
+                <p class="text-xs text-gray-500 font-body">
+                    &copy; 2026 Grow Kids School, Vesu. Singapore • Dubai • India
+                </p>
+                <p class="text-[10px] font-bold uppercase tracking-widest text-gray-400 mt-1">
+                    Made and Managed by <a href="https://www.nodetologic.com"><span class="text-brandYellow">NodeToLogic</span></a>
+                </p>
+            </div>
+            <div class="flex gap-6 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                <a href="#" class="hover:text-brandYellow transition">Privacy Policy</a>
+                <a href="#" class="hover:text-brandYellow transition">Terms of Use</a>
+                <a href="contact.php.html" class="hover:text-brandYellow transition">Location Update</a>
+            </div>
+        </div>
+    </div>
+</footer><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    // 1. Initialize Animate on Scroll
+    AOS.init({
+        duration: 800,       // Animation duration in milliseconds
+        easing: 'ease-out-cubic', // Smooth easing 
+        once: true,          // Whether animation should happen only once while scrolling down
+        offset: 100,         // Offset (in px) from the original trigger point
+    });
+
+    // 2. Simple Mobile Menu Toggle Logic
+    document.addEventListener('DOMContentLoaded', () => {
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if(mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    });
+</script>
+</body>
+</html>
